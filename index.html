@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>hashini | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/images/global-icon.png" type="image/jpg">
+</head>
+<body>
+    <!-- 🔹 Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">hashini</div>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 🔹 Hero Section -->
+  <header class="hero-section">
+    <div class="hero-content">
+      <img src="assets/my.jpeg" alt="My Photo" class="profile-img" />
+      <h1>Hashini Sewwandi</h1>
+      <p class="tagline">Trainee Software developer</p>
+      <p class="location">Kiriwawla,Thorayaya, Sri Lanka</p>
+      <!-- Social Links -->
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/hashini-sewwandi-667430318" target="_blank">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" />
+        </a>
+        <a href="https://github.com/hashinisewwandi333" target="_blank">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
+        </a>
+      </div>
+
+      <!-- About Section -->
+<section id="about" class="about-section">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>
+      I’m an enthusiastic IT undergraduate passionate about building scalable, efficient, and user-centered software solutions.
+      I enjoy both frontend and backend development and continuously seek to improve my skills and contribute to real-world projects.
+    </p>
+  </div>
+</section>
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+  <div class="container">
+    <h2>Skills</h2>
+    <ul class="skills-grid">
+      <li>HTML5, CSS3, JavaScript, React.js</li>
+      <li>Node.js, Express.js, PHP, MySQL, MongoDB</li>
+      <li>Java, C#, Python, .NET</li>
+      <li>Git, GitHub, Postman</li>
+    </ul>
+  </div>
+</section>
+<!-- Projects Section -->
+<section id="projects" class="projects-section">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      
+      <!-- Project 1 -->
+      <div class="project-card">
+        <img src="assets/plant.png" alt="Food Ordering System" class="project-image" />
+        <h3>Flower Plant website</h3>
+        <p class="project-tech">React.js, Node.js, MongoDB</p>
+        Developed a full-stack e-commerce site with product filtering, shopping cart, and admin dashboard.
+        <p class="project-description">
+          
+        </p>
+        <a href="https://github.com/hashinisewwandi333/plantsProject" target="_blank" class="btn secondary-btn">View on GitHub</a>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <img src="assets/ass.png" alt="Online Voting System" class="project-image" />
+        <h3>Plant inventory system</h3>
+        <p class="project-tech">Access</p>
+        <p class="project-description">
+         Designed and developed a system to manage plant inventory, customer information, and sales,Created tables, queries,forms,and reports for efficient data handling and user interaction 
+        </p>
+        <a href="https://github.com/hashinisewwandi333/accessProject" target="_blank" class="btn secondary-btn">View on GitHub</a>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <img src="assets/trp.png" alt="Bookshop Inventory System" class="project-image" />
+        <h3>Trip Planning system </h3>
+        <p class="project-tech">php, SQL</p>
+        <p class="project-description">
+         
+        </p>
+        <a href="https://github.com/hashinisewwandi333/TripPhp" target="_blank" class="btn secondary-btn">View on GitHub</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2>Send a Message</h2>
+    <form id="contact-form" class="contact-form">
+      <input type="text" name="from_name" placeholder="Your Name" required />
+      <input type="email" name="from_email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn secondary-btn">Send Message</button>
+    </form>
+    <p id="status" class="form-status"></p>
+  </div>
+</section>
+
+
+
+      
+      <!-- CV Download Button -->
+      <a href="assets/Hashini_CV .pdf" class="btn primary-btn" download>📄 Download CV</a>
+    </div>
+    
+  </header>
+
+
+  <!-- Navigation + Hero Section -->
+  <!-- ... (meeta kalin dunnā code eka yanna me idala) -->
+ <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
